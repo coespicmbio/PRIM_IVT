@@ -2,6 +2,8 @@
 #### Gerando raster de cavernas ####
 ####################################
 
+
+
 library (raster)
 library(maptools)
 setwd("D:/PRIM_estrada/cavernas")
